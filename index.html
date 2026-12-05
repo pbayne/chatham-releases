@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chatham — what’s said in the room stays in the room</title>
+<meta property="og:title" content="Chatham — meeting notes that stay on your Mac"><meta property="og:image" content="https://pbayne.github.io/chatham-releases/shots/note-formatting-warm-light.png"><meta name="description" content="Chatham records your calls, transcribes them on your Mac, and writes the notes. No meeting bot, no cloud required.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1c18;--muted:#6b675d;--canvas:#f6f3ea;--card:#fffdf7;--line:#e4dfd2;--accent:#f2cf5b}
+*{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px}.brand img{width:28px;height:28px;border-radius:7px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:500;padding:12px 20px;border-radius:999px;font-size:15px}
+.btn.small{padding:8px 15px;font-size:14px}.btn svg{width:16px;height:16px}
+.hero{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:center;padding:56px 0 72px}
+.pill{display:inline-block;font-size:13px;padding:4px 11px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--muted);margin-bottom:22px}
+h1{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:64px;line-height:1.02;letter-spacing:-.02em;margin:0 0 20px}
+.lede{font-size:19px;color:var(--muted);margin:0 0 30px;max-width:34ch}
+.req{font-size:13px;color:var(--muted);margin-top:14px}
+.shot{border-radius:14px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 24px 60px -20px rgba(60,48,20,.35);border:1px solid var(--line);background:var(--card)}
+.shot img{display:block;width:100%}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:56px 0;border-top:1px solid var(--line)}
+.f h3{font-family:Newsreader,Georgia,serif;font-weight:500;font-size:24px;margin:0 0 8px}.f p{margin:0;color:var(--muted)}
+.second{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:center;padding:40px 0 80px}
+h2{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:44px;line-height:1.05;letter-spacing:-.015em;margin:0 0 14px}
+.trust{display:flex;gap:26px;flex-wrap:wrap;color:var(--muted);font-size:14px;margin-top:22px}.trust span::before{content:"✓ ";color:#4a7a3a}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between}
+footer a{color:inherit}
+@media (max-width:900px){.hero,.second{grid-template-columns:1fr;gap:32px;padding:32px 0 48px}.second .shot{order:2}h1{font-size:46px}h2{font-size:34px}.feats{grid-template-columns:1fr;gap:22px}footer{flex-direction:column;gap:8px}}
+</style></head><body><div class="wrap">
+<nav><div class="brand"><img src="icon.png" alt="">Chatham</div><a class="btn small" href="https://github.com/pbayne/chatham-releases/releases/latest/download/Chatham.dmg">Download</a></nav>
+<section class="hero"><div><span class="pill">New · Parakeet v2 transcription</span>
+<h1>What’s said in the room stays in the room.</h1>
+<p class="lede">Chatham records your calls, transcribes them on your Mac and writes the notes: decisions, owners and follow-ups. No meeting bot, no cloud required.</p>
+<a class="btn" href="https://github.com/pbayne/chatham-releases/releases/latest/download/Chatham.dmg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>Download for Mac</a>
+<div class="req">Free · Apple Silicon · macOS 13 or later · Signed and notarized by Apple</div></div>
+<div class="shot"><img src="shots/note-formatting-warm-light.png" alt="A Chatham meeting note with summary, decisions and action items"></div></section>
+<section class="feats"><div class="f"><h3>Your Mac, not a bot</h3><p>It records the call's audio on your Mac. Nobody gets a bot joining the meeting, and nothing has to leave your computer.</p></div><div class="f"><h3>Transcribes on-device</h3><p>Parakeet runs on Apple's Neural Engine: a 30-minute meeting is transcribed in about 8 seconds, with who said what.</p></div><div class="f"><h3>Notes that do the work</h3><p>Summary, decisions and action items with owners, plus a follow-up email drafted for you to review.</p></div></section>
+<section class="second"><div class="shot"><img src="shots/home-today-warm-light.png" alt="Chatham Home with today's meetings and follow-ups"></div>
+<div><h2>Ready before the call starts.</h2><p class="lede">It reads your calendar, offers a prep brief and starts recording on time. Follow-ups are tracked per customer.</p>
+<div class="trust"><span>Works with Zoom, Meet, Teams</span><span>Local AI or your own key</span><span>Exports to Obsidian</span></div></div></section>
+<footer><span>© 2026 Gilded Phoenix LLC</span><span><a href="https://github.com/pbayne/chatham-releases/releases">Release notes</a> · <a href="https://github.com/pbayne/chatham-releases/blob/main/THIRD_PARTY_NOTICES.md">Notices</a></span></footer>
+</div></body></html>
